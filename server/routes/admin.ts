@@ -31,7 +31,7 @@ export function adminRoutes(ctx: AppContext) {
     const now = Date.parse(`${ctx.today()}T00:00:00Z`);
     const freshness = CSV_KINDS.map((k) => {
       const at = pub.bundle.freshness[k] ?? null;
-      const ageDays = at ? Math.floor((now - Date.parse(at)) / 86400000) : null;
+      const ageDays = at ? Math.max(0, Math.floor((now - Date.parse(at)) / 86400000)) : null;
       return { kind: k, lastUpdated: at, ageDays, stale: ageDays === null || ageDays > staleDays };
     });
     const unpublishedTerms = pub.bundle.terms.filter((t) => !t.offeringsPublished).map((t) => t.name);
@@ -90,9 +90,9 @@ export function adminRoutes(ctx: AppContext) {
     }
     const status = result.errors.length ? "invalid" : draftId ? "staged" : "discarded";
     await db.query(`insert into imports (id, institution_id, kind, filename, status, row_count, errors, warnings, diff, draft_version_id, created_by) values ($1,$2,$3,$4,$5,$6,$7::jsonb,$8::jsonb,$9::jsonb,$10,$11)`,
-      [id, inst, body.data.kind, body.data.filename, status, result.rowCount, JSON.stringify(result.errors), JSON.stringify(result.warnings), JSON.stringify(result.diff), draftId, req.user!.id]);
+      [id, inst, body.data.kind, body.data.filename, status, result.rowCount, JSON.stringify(result.errors), JSON.stringify(result.warnings), JSON.stringify(result.errors.length ? [] : result.diff), draftId, req.user!.id]);
     await audit(db, { institutionId: inst, actorId: req.user!.id, action: `import.csv.${status}`, target: id, allowed: true });
-    res.json({ id, status, kind: body.data.kind, rowCount: result.rowCount, errors: result.errors, warnings: result.warnings, diff: result.diff, draftVersionId: draftId, noChanges: !result.errors.length && !result.diff.length });
+    res.json({ id, status, kind: body.data.kind, rowCount: result.rowCount, errors: result.errors, warnings: result.warnings, diff: result.errors.length ? [] : result.diff, draftVersionId: draftId, noChanges: !result.errors.length && !result.diff.length });
   });
 
   /** Import a PDF, HTML or text policy document into a draft version. */
