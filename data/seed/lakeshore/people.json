@@ -1,0 +1,11 @@
+{
+  "_notice": "SYNTHETIC DEMO DATA for a second fictional institution, used to test isolation between institutions.",
+  "students": [
+    {"id": "L2001", "name": "Alex Morgan (synthetic)", "program": "HIST-AA", "catalogYear": 2025, "entryTerm": "2026FA",
+     "courses": [{"code": "HIST 100", "term": "2026FA", "credits": 3, "status": "in_progress"}], "exceptions": []}
+  ],
+  "users": [
+    {"id": "u-lk-alex", "name": "Alex Morgan", "email": "alex@lakeshore.example.edu", "role": "student", "studentId": "L2001"},
+    {"id": "u-lk-advisor", "name": "Pat Lee", "email": "plee@lakeshore.example.edu", "role": "advisor", "advises": ["L2001"]}
+  ]
+}

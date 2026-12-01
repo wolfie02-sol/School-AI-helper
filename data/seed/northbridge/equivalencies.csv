@@ -1,0 +1,5 @@
+external_institution,external_code,external_title,local_code,status,min_grade,effective_from,source_id
+Riverton Community College,MATH 125,Elementary Statistics,STAT 201,pending,C,2026-06-01,pol-transfer-eval
+Riverton Community College,CSC 140,Programming Fundamentals,CS 110,approved,C,2024-01-01,pol-transfer-eval
+Riverton Community College,ENG 101,Composition I,GEN 101,approved,C-,2020-01-01,pol-transfer-eval
+Lakeview College,STA 210,Statistical Methods,STAT 201,approved,C,2023-01-01,pol-transfer-eval

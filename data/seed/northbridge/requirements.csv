@@ -1,0 +1,16 @@
+program_code,catalog_year,requirement_id,label,type,courses,n,credits,attribute,min_grade,source_id
+DS-BS,2025,DS25-PROG,Programming core,all_of,CS 110;CS 210,,,,C,cat25-ds-program
+DS-BS,2025,DS25-MATH,Mathematics,all_of,MATH 151;MATH 210,,,,C,cat25-ds-program
+DS-BS,2025,DS25-STAT,Statistics,all_of,STAT 201;STAT 310,,,,C,cat25-ds-stat
+DS-BS,2025,DS25-CORE,Data science core,all_of,DS 200;DS 320;DS 340;DS 450,,,,C,cat25-ds-program
+DS-BS,2025,DS25-ELEC,Data science electives,credits_from,,,6,ELEC-DS,C,cat25-ds-electives
+DS-BS,2023,DS23-PROG,Programming core,all_of,CS 110;CS 210,,,,C,cat23-ds-program
+DS-BS,2023,DS23-MATH,Mathematics,all_of,MATH 151;MATH 152,,,,C,cat23-ds-program
+DS-BS,2023,DS23-STAT,Statistics,all_of,STAT 201,,,,C,cat23-ds-program
+DS-BS,2023,DS23-CORE,Data science core,all_of,DS 200;DS 320;DS 340;DS 450,,,,C,cat23-ds-program
+DS-BS,2023,DS23-ELEC,Data science electives,credits_from,,,9,ELEC-DS,C-,cat23-ds-program
+BIO-BS,2025,BIO25-CORE,Biology core,all_of,BIO 110;BIO 120;BIO 230;BIO 340;BIO 490,,,,C,cat25-bio-program
+BIO-BS,2025,BIO25-CHEM,Chemistry,all_of,CHEM 110;CHEM 111,,,,C-,cat25-bio-program
+BIO-BS,2025,BIO25-QUANT,Quantitative reasoning,choose_n,STAT 201;MATH 151,1,,,C,cat25-bio-program
+BIO-BS,2025,BIO25-ELEC,Biology electives,credits_from,,,6,ELEC-BIO,C,cat25-bio-program
+BIO-BS,2025,BIO25-RES,Residency: 30 credits at Northbridge,residency,,,30,,,cat25-bio-program

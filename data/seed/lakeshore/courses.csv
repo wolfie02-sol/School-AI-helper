@@ -1,0 +1,3 @@
+code,title,credits,prerequisites,corequisites,attributes,typical_terms,source_id
+HIST 100,US History,3,,,,FA;SP,lk-cat
+HIST 200,Historiography,3,HIST 100 [C],,,FA;SP,lk-cat

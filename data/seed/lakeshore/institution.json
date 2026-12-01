@@ -1,0 +1,4 @@
+{
+  "id": "lksc", "slug": "lakeshore", "name": "Lakeshore College", "fictional": true,
+  "settings": {"currentTerm": "2026FA", "defaultMaxCoursesPerTerm": 4, "passingGrade": "D", "passCountsAs": "C", "minGpa": 2.0, "doubleCounting": "one_requirement_per_course", "staleAfterDays": 180}
+}

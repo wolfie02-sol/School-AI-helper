@@ -1,0 +1,4 @@
+program_code,catalog_year,name,total_credits,min_gpa,default_min_grade,source_id
+DS-BS,2025,B.S. Data Science,48,2.0,C,cat25-ds-program
+DS-BS,2023,B.S. Data Science,48,2.0,C,cat23-ds-program
+BIO-BS,2025,B.S. Biology,46,2.0,C,cat25-bio-program

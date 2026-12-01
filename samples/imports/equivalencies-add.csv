@@ -1,0 +1,3 @@
+external_institution,external_code,external_title,local_code,status,min_grade,effective_from,source_id
+Lakeview College,STA 315,Regression Analysis,STAT 310,approved,C,2026-09-01,pol-transfer-eval
+Riverton Community College,CSC 240,Data Structures,CS 210,pending,C,2026-09-01,pol-transfer-eval

@@ -1,0 +1,13 @@
+---
+title: Grade Appeal Policy
+doc_id: pol-grade-appeal
+kind: policy
+url: https://registrar.northbridge.example.edu/policies/grade-appeals
+effective_from: 2026-01-01
+visibility: public
+---
+§7.1 FILING AN APPEAL
+A student may appeal a final grade within 30 days after grades are posted. The appeal is first discussed with the instructor and then submitted to the department chair.
+
+§7.2 EFFECT ON PREREQUISITES
+While an appeal is pending, the posted grade is used for prerequisite checks. If the grade changes, prerequisite checks use the new grade from the date it is posted.

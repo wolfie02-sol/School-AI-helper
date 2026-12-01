@@ -1,0 +1,7 @@
+code,title,credits,prerequisites,corequisites,attributes,typical_terms,source_id
+DS 470,Deep Learning,three,DS 320 [C],,ELEC-DS,FA,cat25-courses-ds
+DS 480,Causal Inference,3,STAT 310 [Q] AND (DS 320,,ELEC-DS,SP,cat25-courses-ds
+DS 490,Research Seminar,3,XYZ 999 [C],,,FA;SP,cat25-courses-ds
+DS10,Bad Code,3,,,,FA,cat25-courses-ds
+DS 490,Duplicate Row,3,,,,FA,cat25-courses-ds
+DS 495,Special Topics,3,,,,WINTER,cat25-courses-ds

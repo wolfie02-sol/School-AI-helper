@@ -1,0 +1,2 @@
+program_code,catalog_year,requirement_id,label,type,courses,n,credits,attribute,min_grade,source_id
+HIST-AA,2025,LK-CORE,History core,all_of,HIST 100;HIST 200,,,,C,lk-cat

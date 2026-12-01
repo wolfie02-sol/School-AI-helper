@@ -1,0 +1,5 @@
+rule_id,topic,subject,value,source_id
+PR-1,max_courses_per_term,*,6,pol-registration
+PR-2,prereq_timing,DS 450,completed_before_enrollment,cat25-ds450
+PR-3,prereq_timing,DS 450,concurrent_with_department_permission,hb-ds-2025-capstone
+PR-4,withdrawal_counts_toward_prereq,*,no,pol-withdrawal-2025

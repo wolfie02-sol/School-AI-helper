@@ -1,0 +1,30 @@
+code,title,credits,prerequisites,corequisites,attributes,typical_terms,source_id
+GEN 101,First-Year Writing,3,,,GENED,FA;SP,cat25-courses-gen
+GEN 102,Public Speaking,3,,,GENED,FA;SP,cat25-courses-gen
+GEN 103,World History,3,,,GENED,FA;SP,cat25-courses-gen
+GEN 104,Introduction to Psychology,3,,,GENED,FA;SP,cat25-courses-gen
+GEN 105,Art Appreciation,3,,,GENED,FA;SP,cat25-courses-gen
+MATH 110,College Algebra,3,,,,FA;SP,cat25-courses-math
+MATH 151,Calculus I,4,MATH 110 [C],,,FA;SP,cat25-courses-math
+MATH 152,Calculus II,4,MATH 151 [C],,,FA;SP,cat25-courses-math
+MATH 210,Linear Algebra,3,MATH 151 [C],,,FA;SP,cat25-courses-math
+STAT 201,Introduction to Statistics,3,MATH 110 [C-],,QUANT,FA;SP,cat25-courses-stat
+STAT 310,Applied Regression,3,STAT 201 [C] AND (MATH 151 [C] OR MATH 210 [C]),,,FA;SP,cat25-courses-stat
+CS 110,Introduction to Programming,4,,,,FA;SP,cat25-courses-cs
+CS 210,Data Structures,4,CS 110 [C],,,FA;SP,cat25-courses-cs
+DS 200,Foundations of Data Science,3,CS 110 [C] AND (STAT 201 [C] OR MATH 151 [C]),,,FA;SP,cat25-courses-ds
+DS 320,Machine Learning,3,DS 200 [C] AND STAT 310 [C] AND (MATH 210 [C] OR MATH 152 [C]),,,FA,cat25-courses-ds
+DS 330,Database Systems,3,CS 110 [C],,ELEC-DS,FA;SP,cat25-courses-ds
+DS 340,Data Engineering,3,CS 210 [C] AND DS 200 [C],,,FA;SP,cat25-courses-ds
+DS 360,Ethics of Data,3,,,ELEC-DS;ELEC-BIO,FA;SP,cat25-courses-ds
+DS 410,Data Visualization,3,DS 200 [C],,ELEC-DS,SP,cat25-courses-ds
+DS 450,Data Science Capstone,4,DS 320 [C] AND DS 340 [C],,,SP,cat25-ds450
+BIO 110,Principles of Biology I,4,,,,FA;SP,cat25-courses-bio
+BIO 120,Principles of Biology II,4,BIO 110 [C],,,FA;SP,cat25-courses-bio
+BIO 230,Genetics,4,BIO 120 [C] AND CHEM 110 [C-],,,FA,cat25-courses-bio
+BIO 250,Ecology,3,BIO 120 [C],,ELEC-BIO,SP,cat25-courses-bio
+BIO 320,Bioinformatics,3,BIO 230 [C] AND (CS 110 [C] OR DS 200 [C]),,ELEC-DS;ELEC-BIO,SP,cat25-courses-bio
+BIO 340,Cell Biology,4,BIO 230 [C] AND CHEM 110 [C],,,SP,cat25-courses-bio
+BIO 490,Senior Seminar in Biology,2,BIO 340 [C],,,FA;SP,cat25-courses-bio
+CHEM 110,General Chemistry I,4,MATH 110 [C-],CHEM 111,,FA;SP,cat25-courses-chem
+CHEM 111,General Chemistry I Laboratory,1,,CHEM 110,,FA;SP,cat25-courses-chem

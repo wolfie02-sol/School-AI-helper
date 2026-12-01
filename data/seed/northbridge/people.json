@@ -1,0 +1,85 @@
+{
+  "_notice": "SYNTHETIC DEMO DATA. These people and records are fictional and exist only for development.",
+  "students": [
+    {
+      "id": "S1001", "name": "Maya Chen (synthetic)", "program": "DS-BS", "catalogYear": 2025,
+      "entryTerm": "2025FA", "expectedGradTerm": "2027SP",
+      "courses": [
+        {"code": "CS 110", "term": "2025SU", "credits": 4, "grade": "B", "status": "transfer", "transferInstitution": "Riverton Community College", "transferCode": "CSC 140", "approval": "approved"},
+        {"code": "GEN 101", "term": "2025SU", "credits": 3, "grade": "A", "status": "transfer", "transferInstitution": "Riverton Community College", "transferCode": "ENG 101", "approval": "approved"},
+        {"code": "MATH 110", "term": "2025FA", "credits": 3, "grade": "A", "status": "completed"},
+        {"code": "MATH 151", "term": "2025FA", "credits": 4, "grade": "B", "status": "completed"},
+        {"code": "STAT 201", "term": "2025FA", "credits": 3, "grade": "A-", "status": "completed"},
+        {"code": "CS 210", "term": "2025FA", "credits": 4, "grade": "B+", "status": "completed"},
+        {"code": "GEN 102", "term": "2025FA", "credits": 3, "grade": "A", "status": "completed"},
+        {"code": "MATH 210", "term": "2026SP", "credits": 3, "grade": "B-", "status": "completed"},
+        {"code": "DS 200", "term": "2026SP", "credits": 3, "grade": "A", "status": "completed"},
+        {"code": "STAT 310", "term": "2026SP", "credits": 3, "grade": "B", "status": "completed"},
+        {"code": "DS 360", "term": "2026SP", "credits": 3, "grade": "A", "status": "completed"},
+        {"code": "DS 330", "term": "2026SP", "credits": 3, "grade": "B", "status": "completed"},
+        {"code": "DS 320", "term": "2026FA", "credits": 3, "status": "in_progress"},
+        {"code": "DS 340", "term": "2026FA", "credits": 3, "status": "in_progress"},
+        {"code": "GEN 103", "term": "2026FA", "credits": 3, "status": "in_progress"}
+      ],
+      "exceptions": []
+    },
+    {
+      "id": "S1002", "name": "Jordan Rivera (synthetic)", "program": "DS-BS", "catalogYear": 2025,
+      "entryTerm": "2025FA", "priorProgram": "BIO-BS", "priorCatalogYear": 2025, "programChangeTerm": "2026FA",
+      "courses": [
+        {"code": "STAT 201", "term": "2025SU", "credits": 3, "grade": "B", "status": "transfer", "transferInstitution": "Riverton Community College", "transferCode": "MATH 125", "approval": "pending"},
+        {"code": "BIO 110", "term": "2025FA", "credits": 4, "grade": "B", "status": "completed"},
+        {"code": "CHEM 110", "term": "2025FA", "credits": 4, "grade": "C+", "status": "completed"},
+        {"code": "CHEM 111", "term": "2025FA", "credits": 1, "grade": "B", "status": "completed"},
+        {"code": "MATH 110", "term": "2025FA", "credits": 3, "grade": "B", "status": "completed"},
+        {"code": "GEN 101", "term": "2025FA", "credits": 3, "grade": "A", "status": "completed"},
+        {"code": "BIO 120", "term": "2026SP", "credits": 4, "grade": "B-", "status": "completed"},
+        {"code": "CS 110", "term": "2026SP", "credits": 4, "grade": "B", "status": "completed"},
+        {"code": "MATH 151", "term": "2026SP", "credits": 4, "grade": "C-", "status": "completed"},
+        {"code": "BIO 250", "term": "2026SP", "credits": 3, "grade": "B", "status": "completed"},
+        {"code": "GEN 104", "term": "2026SP", "credits": 3, "status": "completed", "note": "Final grade not yet posted"},
+        {"code": "BIO 230", "term": "2026FA", "credits": 4, "status": "in_progress"},
+        {"code": "CS 210", "term": "2026FA", "credits": 4, "status": "in_progress"},
+        {"code": "MATH 152", "term": "2026FA", "credits": 4, "status": "withdrawn", "grade": "W"}
+      ],
+      "exceptions": [
+        {"kind": "prereq_override", "course": "DS 200", "approval": "approved", "approvedBy": "Data Science Dept.", "note": "Override of the STAT 201 / MATH 151 alternative while the transfer evaluation is pending.", "sourceRef": "pol-registration"}
+      ]
+    },
+    {
+      "id": "S1003", "name": "Priya Natarajan (synthetic)", "program": "DS-BS", "catalogYear": 2023,
+      "entryTerm": "2023FA", "expectedGradTerm": "2027SP",
+      "courses": [
+        {"code": "CS 110", "term": "2023FA", "credits": 4, "grade": "A", "status": "completed"},
+        {"code": "MATH 110", "term": "2023FA", "credits": 3, "grade": "B", "status": "completed"},
+        {"code": "GEN 101", "term": "2023FA", "credits": 3, "grade": "B+", "status": "completed"},
+        {"code": "BIO 110", "term": "2023FA", "credits": 4, "grade": "B", "status": "completed"},
+        {"code": "CS 210", "term": "2024SP", "credits": 4, "grade": "B", "status": "completed"},
+        {"code": "MATH 151", "term": "2024SP", "credits": 4, "grade": "B", "status": "completed"},
+        {"code": "STAT 201", "term": "2024SP", "credits": 3, "grade": "B", "status": "completed"},
+        {"code": "GEN 102", "term": "2024SP", "credits": 3, "grade": "A-", "status": "completed"},
+        {"code": "MATH 152", "term": "2024FA", "credits": 4, "grade": "C+", "status": "completed"},
+        {"code": "DS 200", "term": "2024FA", "credits": 3, "grade": "B+", "status": "completed"},
+        {"code": "GEN 103", "term": "2024FA", "credits": 3, "grade": "B", "status": "completed"},
+        {"code": "STAT 310", "term": "2025SP", "credits": 3, "grade": "B", "status": "completed"},
+        {"code": "DS 330", "term": "2025SP", "credits": 3, "grade": "C-", "status": "completed"},
+        {"code": "GEN 104", "term": "2025SP", "credits": 3, "grade": "A", "status": "completed"},
+        {"code": "DS 320", "term": "2025FA", "credits": 3, "grade": "B", "status": "completed"},
+        {"code": "DS 340", "term": "2025FA", "credits": 3, "grade": "B-", "status": "completed"},
+        {"code": "DS 360", "term": "2026SP", "credits": 3, "grade": "D", "status": "completed"},
+        {"code": "GEN 105", "term": "2026FA", "credits": 3, "status": "in_progress"}
+      ],
+      "exceptions": [
+        {"kind": "substitution", "requirement": "DS23-ELEC", "course": "GEN 104", "approval": "pending", "note": "Student requested Intro Psychology count as a data science elective.", "sourceRef": "cat25-double-count"}
+      ]
+    }
+  ],
+  "users": [
+    {"id": "u-maya", "name": "Maya Chen", "email": "maya@student.northbridge.example.edu", "role": "student", "studentId": "S1001"},
+    {"id": "u-jordan", "name": "Jordan Rivera", "email": "jordan@student.northbridge.example.edu", "role": "student", "studentId": "S1002"},
+    {"id": "u-priya", "name": "Priya Natarajan", "email": "priya@student.northbridge.example.edu", "role": "student", "studentId": "S1003"},
+    {"id": "u-alvarez", "name": "Dr. Rosa Alvarez", "email": "ralvarez@northbridge.example.edu", "role": "advisor", "advises": ["S1001", "S1002"]},
+    {"id": "u-kim", "name": "Dr. Daniel Kim", "email": "dkim@northbridge.example.edu", "role": "advisor", "advises": ["S1003"]},
+    {"id": "u-admin", "name": "Sam Okafor", "email": "sokafor@northbridge.example.edu", "role": "admin"}
+  ]
+}
